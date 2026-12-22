@@ -1,0 +1,188 @@
+/* General page styling */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background-color: #f4f7fb;
+    color: #333;
+    line-height: 1.6;
+}
+
+/* Header */
+header {
+    background-color: #17365d;
+    color: white;
+    text-align: center;
+    padding: 50px 20px;
+}
+
+header h1 {
+    font-size: clamp(26px, 5vw, 42px);
+    margin-bottom: 10px;
+}
+
+header p {
+    font-size: 18px;
+}
+
+/* Main content */
+main {
+    max-width: 1000px;
+    margin: 40px auto;
+    padding: 20px;
+}
+
+/* Sections */
+section {
+    background-color: white;
+    padding: 30px;
+    margin-bottom: 25px;
+    border-radius: 12px;
+    box-shadow: 0 3px 12px rgba(0, 0, 0, 0.08);
+}
+
+h2 {
+    color: #17365d;
+    margin-bottom: 15px;
+}
+
+/* Button */
+button {
+    background-color: #1769aa;
+    color: white;
+    border: none;
+    padding: 12px 22px;
+    margin-top: 20px;
+    border-radius: 6px;
+    cursor: pointer;
+    font-size: 15px;
+}
+
+button:hover {
+    background-color: #104c80;
+}
+
+/* Interests section using Flexbox */
+.interest-container {
+    display: flex;
+    justify-content: center;
+    gap: 20px;
+    flex-wrap: wrap;
+}
+
+.interest-card {
+    background-color: #e4eef9;
+    color: #17365d;
+    padding: 20px;
+    border-radius: 8px;
+    text-align: center;
+    flex: 1;
+    min-width: 150px;
+    font-weight: bold;
+}
+
+/* Footer */
+footer {
+    background-color: #17365d;
+    color: white;
+    text-align: center;
+    padding: 25px;
+}
+
+/* Mobile screen styling */
+/* Mobile screens */
+@media (max-width: 600px) {
+    header {
+        padding: 35px 15px;
+    }
+
+    header h1 {
+        font-size: clamp(26px, 7vw, 36px);
+    }
+
+    main {
+        width: 100%;
+        padding: 12px;
+        margin: 20px auto;
+    }
+
+    section {
+        padding: 20px;
+    }
+
+    .interest-container {
+        flex-direction: column;
+    }
+
+    .project-container {
+        flex-direction: column;
+    }
+
+    .project-card {
+        width: 100%;
+        min-width: 0;
+    }
+}
+ {
+    header h1 {
+        font-size: 27px;
+    }
+
+    main {
+        padding: 12px;
+        margin: 20px auto;
+    }
+
+    section {
+        padding: 20px;
+    }
+
+    .interest-container {
+        flex-direction: column;
+    }
+}
+/* Projects section */
+.project-container {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 20px;
+}
+
+.project-card {
+    background-color: #e4eef9;
+    padding: 20px;
+    border-radius: 8px;
+    flex: 1 1 250px;
+}
+
+.project-card h3 {
+    color: #17365d;
+    margin-bottom: 10px;
+}
+
+.project-card a {
+    display: inline-block;
+    margin-top: 15px;
+    color: #104c80;
+    font-weight: bold;
+}
+
+/* Contact section */
+.contact a {
+    color: #104c80;
+    font-weight: bold;
+}
+/* Tablet and larger screens */
+@media (min-width: 768px) {
+    .interest-container {
+        flex-direction: row;
+    }
+
+    .project-container {
+        flex-direction: row;
+    }
+}
